@@ -1,0 +1,28 @@
+.calculator-button {
+  min-height: 58px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e5e9ef;
+  color: #202938;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.calculator-button.operator {
+  background-color: #315fce;
+  color: white;
+}
+
+.calculator-button.control {
+  background-color: #dce5f5;
+  color: #244b9c;
+  font-size: 16px;
+}
+
+.calculator-button.zero {
+  grid-column: span 2;
+}
+
+.calculator-button:active {
+  opacity: 0.75;
+}
